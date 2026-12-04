@@ -6,7 +6,7 @@ orbs:
 executors:
   nodejs:
     docker:
-      - image: cimg/node:26.13.1
+      - image: cimg/node:26.14.0
     working_directory: ~/syakusyaku
 
 jobs:
